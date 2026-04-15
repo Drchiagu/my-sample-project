@@ -1,0 +1,24 @@
+# logs
+*.logs
+logs/
+  
+# Environment variables (sensitive config)
+.env
+.env.local
+*.env
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ 
+# Temporary or build files
+--pycache--/
+*.pyc
+build/
+dist/
