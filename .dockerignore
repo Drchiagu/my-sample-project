@@ -1,0 +1,4 @@
+--pycache--
+*.pycache.git
+.gitignore
+.vscode
